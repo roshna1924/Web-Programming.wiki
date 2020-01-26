@@ -11,3 +11,7 @@
 4. Fork Existing Repository
 
 ![image1](https://github.com/roshna1924/Web-Programming/blob/master/ICP1/documents/Repo%20Creation.png)
+
+![image2](https://github.com/roshna1924/Web-Programming/blob/master/ICP1/documents/Local%20Git.png)
+
+![](https://github.com/roshna1924/Web-Programming/blob/master/ICP1/documents/Repo%20Creation.png)
