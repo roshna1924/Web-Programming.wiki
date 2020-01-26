@@ -1,6 +1,6 @@
-#                                          Web Programming
-## This is my first wiki page
-## Date: 01/25/2020
+#                                          Web Programming - ICP1
+### This is my first wiki page
+### Date: 01/25/2020
 
 1. Installation of tools
 
