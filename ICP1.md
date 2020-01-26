@@ -2,6 +2,8 @@
 ### This is my first wiki page
 ### Date: 01/25/2020
 
+### Summary:
+
 1. Installation of tools
 
 2. Repository Creation
@@ -9,6 +11,8 @@
 3. Creation of index.html file
 
 4. Fork Existing Repository
+
+### Screenshots:
 
 ![image1](https://github.com/roshna1924/Web-Programming/blob/master/ICP1/documents/Repo%20Creation.png)
 
