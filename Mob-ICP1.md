@@ -2,7 +2,8 @@
 
 ## Name: Roshna Maruti Toke
 ## ID - 23
-Summary:
+
+# Summary:
 
 1. Installation of Android studio
 
@@ -14,9 +15,17 @@ Summary:
 
 5. When clicked on 'LOGOUT' button, the screen is navigating to login screen
 
-Screenshots:
+# Screenshots:
 
+![image1](https://github.com/roshna1924/Web-Programming/blob/master/mobile%20ICP-1/Screenshots/image1.png)
 
+![image2](https://github.com/roshna1924/Web-Programming/blob/master/mobile%20ICP-1/Screenshots/image2.png)
+
+![image3](https://github.com/roshna1924/Web-Programming/blob/master/mobile%20ICP-1/Screenshots/image3.png)
+
+![image4](https://github.com/roshna1924/Web-Programming/blob/master/mobile%20ICP-1/Screenshots/image4.png)
+
+![image5](https://github.com/roshna1924/Web-Programming/blob/master/mobile%20ICP-1/Screenshots/image5.png)
 
 
 
