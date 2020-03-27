@@ -32,5 +32,9 @@
 ## After logout button screen will redirect to main login page.
 ![image5](https://github.com/roshna1924/Web-Programming/blob/master/mobile%20ICP-1/Screenshots/image5.png)
 
+# Conclusion:
+
+We have learned how to design and run code in the android system.
+
 
 
