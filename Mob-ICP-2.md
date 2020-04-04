@@ -5,15 +5,17 @@
 
 # Summary:
 
-1. Installation of Android studio
+1. Created application for food (Pizza & Coffee) order.
 
-2. Created the 'LOGIN' button in the login screen
+2. Created icon to open application.
 
-3. When clicked on 'LOGIN' button, screen is navigating to welcome screen
+3. Created the 'ORDER' and 'SUMMARY' buttons beside each other.
 
-4. Created the 'LOGOUT' button in the welcome screen.
+4. When clicked on the 'SUMMARY' button, the summary should display in a new activity in a ListView.
 
-5. When clicked on 'LOGOUT' button, the screen is navigating to login screen
+5. When clicked on the 'BACK' button, the screen should navigate back to the order screen.
+
+6. When clicked on the 'ORDER' button, an option to send an email with the summary of the order.
 
 # Screenshots:
 
